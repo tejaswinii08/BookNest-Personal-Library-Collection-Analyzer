@@ -1,0 +1,51 @@
+Book_ID,Title,Author,Genre,Year,Rating,Status
+B001,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,4.5,Read
+B002,1984,George Orwell,Dystopian,1949,4.8,Read
+B003,The Hobbit,J.R.R. Tolkien,Fantasy,1937,4.7,Reading
+B004,Pride and Prejudice,Jane Austen,Romance,1813,4.6,Read
+B005,To Kill a Mockingbird,Harper Lee,Classic,1960,4.9,Read
+B006,The Alchemist,Paulo Coelho,Adventure,1988,4.3,Read
+B007,Harry Potter and the Philosopher's Stone,J.K. Rowling,Fantasy,1997,4.8,Read
+B008,The Catcher in the Rye,J.D. Salinger,Classic,1951,4.1,Unread
+B009,The Kite Runner,Khaled Hosseini,Drama,2003,4.7,Read
+B010,Atomic Habits,James Clear,Self-Help,2018,4.9,Reading
+B011,The Book Thief,Markus Zusak,Historical,2005,4.6,Read
+B012,The Fault in Our Stars,John Green,Romance,2012,4.2,Read
+B013,The Hunger Games,Suzanne Collins,Dystopian,2008,4.5,Read
+B014,The Da Vinci Code,Dan Brown,Mystery,2003,4,Unread
+B015,Ikigai,Hector Garcia,Self-Help,2016,4.4,Read
+B016,Little Women,Louisa May Alcott,Classic,1868,4.5,Read
+B017,The Silent Patient,Alex Michaelides,Thriller,2019,4.6,Reading
+B018,Gone Girl,Gillian Flynn,Thriller,2012,4.3,Unread
+B019,The Chronicles of Narnia,C.S. Lewis,Fantasy,1950,4.7,Read
+B020,A Man Called Ove,Fredrik Backman,Drama,2012,4.5,Read
+B021,Educated,Tara Westover,Memoir,2018,4.8,Read
+B022,Becoming,Michelle Obama,Memoir,2018,4.7,Read
+B023,The Psychology of Money,Morgan Housel,Finance,2020,4.8,Reading
+B024,Rich Dad Poor Dad,Robert Kiyosaki,Finance,1997,4.4,Read
+B025,Think and Grow Rich,Napoleon Hill,Self-Help,1937,4.2,Unread
+B026,The Midnight Library,Matt Haig,Fantasy,2020,4.5,Read
+B027,Verity,Colleen Hoover,Thriller,2018,4.4,Read
+B028,It Ends with Us,Colleen Hoover,Romance,2016,4.3,Read
+B029,The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,Drama,2017,4.7,Reading
+B030,The Picture of Dorian Gray,Oscar Wilde,Classic,1890,4.4,Read
+B031,The Road,Cormac McCarthy,Drama,2006,4.1,Unread
+B032,The Secret Garden,Frances Hodgson Burnett,Children,1911,4.3,Read
+B033,Charlotte's Web,E.B. White,Children,1952,4.6,Read
+B034,The Little Prince,Antoine de Saint-Exupéry,Children,1943,4.8,Read
+B035,The Martian,Andy Weir,Science Fiction,2011,4.7,Read
+B036,Dune,Frank Herbert,Science Fiction,1965,4.6,Reading
+B037,Fahrenheit 451,Ray Bradbury,Dystopian,1953,4.5,Read
+B038,Brave New World,Aldous Huxley,Dystopian,1932,4.2,Unread
+B039,The Time Machine,H.G. Wells,Science Fiction,1895,4.1,Read
+B040,Dracula,Bram Stoker,Horror,1897,4.4,Read
+B041,Frankenstein,Mary Shelley,Horror,1818,4.6,Read
+B042,The Shining,Stephen King,Horror,1977,4.5,Unread
+B043,Sherlock Holmes,Arthur Conan Doyle,Mystery,1892,4.8,Read
+B044,Murder on the Orient Express,Agatha Christie,Mystery,1934,4.7,Read
+B045,And Then There Were None,Agatha Christie,Mystery,1939,4.6,Reading
+B046,The Adventures of Tom Sawyer,Mark Twain,Adventure,1876,4.2,Read
+B047,Treasure Island,Robert Louis Stevenson,Adventure,1883,4.4,Read
+B048,Around the World in Eighty Days,Jules Verne,Adventure,1872,4.3,Unread
+B049,The Old Man and the Sea,Ernest Hemingway,Classic,1952,4.5,Read
+B050,Jane Eyre,Charlotte Brontë,Romance,1847,4.6,Read
